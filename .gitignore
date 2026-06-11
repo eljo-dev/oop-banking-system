@@ -1,0 +1,7 @@
+git init
+git add .
+git commit -m "Initial commit: Complete modular OOP banking CLI system"
+git branch -M main
+git remote add origin 
+https://github.com/ELJO-DEV/oop-banking-system.git
+git push -u origin main
